@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Luis 👋
 
-<!--
-**luisfdonavarrete/luisfdonavarrete** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a web developer based in Oakville, Ontario, and I build web applications with **PHP and Laravel**.
 
-Here are some ideas to get you started:
+Lately I've been building [**git-fit**](https://github.com/luisfdonavarrete/git-fit), a full-stack nutrition coach (Laravel + React + TypeScript). It works out personalised calorie and macro targets, plans meals from a recipe catalog, and adjusts your targets based on your real weigh-ins. I built it to replace the clunky coaching spreadsheet I used to track my own progress. [Try it live →](https://fitness.luisnavarrete.dev/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Courses I'm taking
+
+- AWS Certified Developer – Associate (in progress)
+
+### Find me
+
+- 🌐 [luisnavarrete.dev](https://luisnavarrete.dev/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/navarreteluis/)
